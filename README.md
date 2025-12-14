@@ -1,0 +1,1 @@
+this is automail application
